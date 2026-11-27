@@ -53,7 +53,7 @@ public class ClosetSumPair
 
         int nearest = Integer.MAX_VALUE;
         int ans1 = 0;
-        int ans2 = 0;
+        int ans2 = 0 ;
 
         int i = 0;
         int j= arr2.length -1;
